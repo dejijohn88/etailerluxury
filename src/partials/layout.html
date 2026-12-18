@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>%%TITLE%%</title>
+  <meta name="description" content="%%DESCRIPTION%%">
+  <meta name="robots" content="%%ROBOTS%%">
+  <link rel="canonical" href="%%CANONICAL%%">
+  <meta name="theme-color" content="#111111">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Etailer Luxury">
+  <meta property="og:title" content="%%OG_TITLE%%">
+  <meta property="og:description" content="%%DESCRIPTION%%">
+  <meta property="og:url" content="%%CANONICAL%%">
+  <meta property="og:image" content="{{site.domain}}/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"Etailer Luxury","url":"{{site.domain}}","logo":"{{site.domain}}/assets/img/icon-512.png","slogan":"Luxury Without Borders.","email":"{{site.email.customerservice}}","sameAs":["{{site.instagram}}"],"areaServed":["NG","US","GB","CA"]}
+  </script>
+  %%HEAD_EXTRA%%
+  <script>document.documentElement.classList.add('js');window.ETAILER = { ga4: "{{site.ga4_id}}" };</script>
+  <script src="/assets/js/main.js" defer></script>
+</head>
+<body class="%%BODY_CLASS%%">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  {{> header}}
+
+  <main id="main" tabindex="-1">
+%%MAIN%%
+  </main>
+
+  {{> footer}}
+
+  {{> consent}}
+</body>
+</html>

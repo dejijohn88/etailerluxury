@@ -1,0 +1,19 @@
+{
+  "_note": "Brand directory. Set active:false to hide a brand. Order is display order.",
+  "brands": [
+    { "name": "Gucci", "slug": "gucci", "active": true },
+    { "name": "Loewe", "slug": "loewe", "active": true },
+    { "name": "Jimmy Choo", "slug": "jimmy-choo", "active": true },
+    { "name": "Fendi", "slug": "fendi", "active": true },
+    { "name": "Prada", "slug": "prada", "active": true },
+    { "name": "Balenciaga", "slug": "balenciaga", "active": true },
+    { "name": "Bottega Veneta", "slug": "bottega-veneta", "active": true },
+    { "name": "Amina Muaddi", "slug": "amina-muaddi", "active": true },
+    { "name": "Dolce & Gabbana", "slug": "dolce-gabbana", "active": true },
+    { "name": "Valentino", "slug": "valentino", "active": true },
+    { "name": "Louis Vuitton", "slug": "louis-vuitton", "active": true },
+    { "name": "Hermès", "slug": "hermes", "active": true },
+    { "name": "Dior", "slug": "dior", "active": true }
+  ],
+  "categories": ["Handbags", "Footwear", "Fashion Accessories", "Jewelry", "Watches"]
+}

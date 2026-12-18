@@ -1,0 +1,159 @@
+<!--meta {"title": "Request Personal Shopping | Sourcing Request | Etailer Luxury", "description": "Tell Etailer Luxury what you are looking for — brand, item, size and budget — and we will help you find the right luxury shopping opportunity.", "path": "/request-sourcing", "nav": "request"} -->
+
+<section class="page-hero page-hero--dark">
+  <div class="container">
+    <p class="eyebrow">Personal Shopping Request</p>
+    <h1 class="display-1">Your Next Luxury Find <em>Starts Here.</em></h1>
+    <p class="lead">Tell us what you are looking for, and we will help you discover the right luxury shopping opportunity.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container container--mid">
+    <div class="wa-callout reveal">
+      <div>
+        <p class="eyebrow">Prefer to chat?</p>
+        <h2 class="display-3">Message Kessiena directly on WhatsApp.</h2>
+        <p>Share what you are looking for and get a personal reply. Or use the form below and we will be in touch.</p>
+      </div>
+      <a class="btn btn--dark" href="{{whatsapp:chat}}" target="_blank" rel="noopener" data-track="whatsapp_click">Chat on WhatsApp <span class="visually-hidden">(opens WhatsApp)</span></a>
+    </div>
+    <form name="sourcing-request" method="POST" data-netlify="true" netlify-honeypot="company_url" class="form form-card" data-ajax-form
+          data-start-event="sourcing_form_start" data-success-event="sourcing_form_submit"
+          data-success-title="Thank you for your sourcing request."
+          data-success-message="Our team will review your requirements and contact you regarding product availability and the next steps. Submitting a request does not constitute a confirmed order or guarantee product availability."
+          data-fallback-email="{{site.email.concierge}}" novalidate>
+      <input type="hidden" name="form-name" value="sourcing-request">
+      <input type="hidden" name="inquiry_type" value="Personal shopping inquiry">
+      {{> attribution}}
+      <p class="hp" aria-hidden="true"><label>Leave empty <input name="company_url" tabindex="-1" autocomplete="off"></label></p>
+
+      <fieldset class="form-section">
+        <legend>Your details</legend>
+        <div class="form-grid">
+          <div class="field">
+            <label for="sr-name">Full name <span class="req" aria-hidden="true">*</span></label>
+            <input id="sr-name" name="full_name" type="text" autocomplete="name" maxlength="120" required>
+          </div>
+          <div class="field">
+            <label for="sr-email">Email address <span class="req" aria-hidden="true">*</span></label>
+            <input id="sr-email" name="email" type="email" autocomplete="email" maxlength="160" required>
+          </div>
+          <div class="field">
+            <label for="sr-phone">Phone or WhatsApp <span class="opt">(optional)</span></label>
+            <input id="sr-phone" name="phone_whatsapp" type="tel" autocomplete="tel" maxlength="40" aria-describedby="sr-phone-hint">
+            <span class="hint" id="sr-phone-hint">Include your country code, e.g. +234.</span>
+          </div>
+          <div class="field">
+            <label for="sr-contact-method">Preferred contact method <span class="req" aria-hidden="true">*</span></label>
+            <select id="sr-contact-method" name="preferred_contact_method" required>
+              <option value="">Select a method</option>
+              <option>Email</option>
+              <option>Phone call</option>
+              <option>WhatsApp</option>
+              <option>Instagram direct message</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="sr-residence">Country of residence <span class="req" aria-hidden="true">*</span></label>
+            <select id="sr-residence" name="country_of_residence" autocomplete="country-name" required>{{> country-options}}</select>
+          </div>
+          <div class="field">
+            <label for="sr-delivery">Delivery country <span class="req" aria-hidden="true">*</span></label>
+            <select id="sr-delivery" name="delivery_country" required>{{> country-options}}</select>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="form-section">
+        <legend>What you are looking for</legend>
+        <div class="form-grid">
+          <div class="field">
+            <label for="sr-category">Product category <span class="req" aria-hidden="true">*</span></label>
+            <select id="sr-category" name="product_category" required>
+              <option value="">Select a category</option>
+              <option>Handbags</option>
+              <option>Shoes</option>
+              <option>Accessories</option>
+              <option>Jewelry</option>
+              <option>Watches</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="sr-brand">Preferred brand <span class="opt">(optional)</span></label>
+            <input id="sr-brand" name="preferred_brand" type="text" list="brand-list" maxlength="80">
+            <datalist id="brand-list">
+              <option value="Gucci"><option value="Loewe"><option value="Jimmy Choo"><option value="Fendi"><option value="Prada">
+              <option value="Balenciaga"><option value="Bottega Veneta"><option value="Amina Muaddi"><option value="Dolce &amp; Gabbana"><option value="Valentino">
+            </datalist>
+          </div>
+          <div class="field field--full">
+            <label for="sr-description">Product description <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="sr-description" name="product_description" rows="5" maxlength="3000" required aria-describedby="sr-description-hint"></textarea>
+            <span class="hint" id="sr-description-hint">The more detail, the better — product name, style, material, hardware or anything else that helps us find it.</span>
+          </div>
+          <div class="field">
+            <label for="sr-size">Preferred size <span class="opt">(optional)</span></label>
+            <input id="sr-size" name="preferred_size" type="text" maxlength="40">
+          </div>
+          <div class="field">
+            <label for="sr-color">Preferred colour <span class="opt">(optional)</span></label>
+            <input id="sr-color" name="preferred_color" type="text" maxlength="60">
+          </div>
+          <div class="field">
+            <label for="sr-budget">Estimated budget <span class="opt">(optional)</span></label>
+            <select id="sr-budget" name="estimated_budget">
+              <option value="">Select a range</option>
+              <option>Under 500</option>
+              <option>500 – 1,000</option>
+              <option>1,000 – 2,500</option>
+              <option>2,500 – 5,000</option>
+              <option>5,000 – 10,000</option>
+              <option>10,000+</option>
+              <option>Prefer not to say</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="sr-currency">Budget currency <span class="req" aria-hidden="true" data-currency-req hidden>*</span></label>
+            <select id="sr-currency" name="budget_currency" aria-describedby="sr-currency-hint">
+              <option value="">Select currency</option>
+              <option>USD</option>
+              <option>GBP</option>
+              <option>CAD</option>
+              <option>NGN</option>
+              <option>EUR</option>
+              <option>Other</option>
+            </select>
+            <span class="hint" id="sr-currency-hint">For reference only — no payment is taken on this website.</span>
+          </div>
+          <div class="field">
+            <label for="sr-url">Product reference URL <span class="opt">(optional)</span></label>
+            <input id="sr-url" name="product_reference_url" type="url" placeholder="https://" maxlength="500">
+          </div>
+          <div class="field">
+            <label for="sr-date">Required delivery date <span class="opt">(optional)</span></label>
+            <input id="sr-date" name="required_delivery_date" type="date">
+          </div>
+          <div class="field field--full">
+            <label for="sr-additional">Additional information <span class="opt">(optional)</span></label>
+            <textarea id="sr-additional" name="additional_information" rows="4" maxlength="3000"></textarea>
+          </div>
+        </div>
+      </fieldset>
+
+      <div class="field field--check">
+        <input id="sr-privacy" name="privacy_acknowledgment" type="checkbox" value="yes" required>
+        <label for="sr-privacy">I have read the <a href="/privacy">Privacy Policy</a> and agree that Etailer Luxury may use these details to respond to my sourcing request. <span class="req" aria-hidden="true">*</span></label>
+      </div>
+      <div class="field field--check">
+        <input id="sr-marketing" name="marketing_consent" type="checkbox" value="yes">
+        <label for="sr-marketing">I would also like to join the Etailer Private List for curated finds and exclusive updates. (Optional — you can unsubscribe at any time.)</label>
+      </div>
+
+      <p class="form-note">Submitting a request does not constitute a confirmed order or guarantee product availability. Every applicable cost will be set out in your quotation before you commit. <span class="req" aria-hidden="true">*</span> Required field.</p>
+      <div><button class="btn btn--dark" type="submit">Submit Sourcing Request</button></div>
+      <div class="form__status" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>

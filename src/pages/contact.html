@@ -1,0 +1,99 @@
+<!--meta {"title": "Contact Us | Etailer Luxury", "description": "Contact Etailer Luxury about personal shopping, an existing order or a business partnership. We would love to hear from you.", "path": "/contact", "nav": "contact"} -->
+
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Contact</p>
+    <h1 class="display-1">Let's <em>Connect.</em></h1>
+    <p class="lead">Whether you are searching for your next luxury purchase or exploring a commercial partnership, we would love to hear from you.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="contact-cats">
+      <div class="contact-cat reveal">
+        <p class="eyebrow">01</p>
+        <h2>Personal Shopping</h2>
+        <p>Product sourcing and shopping inquiries.</p>
+        <a href="mailto:{{site.email.concierge}}" data-track="email_click">{{site.email.concierge}}</a>
+      </div>
+      <div class="contact-cat reveal">
+        <p class="eyebrow">02</p>
+        <h2>Customer Support</h2>
+        <p>Existing purchase and delivery inquiries.</p>
+        <a href="mailto:{{site.email.customerservice}}" data-track="email_click">{{site.email.customerservice}}</a>
+      </div>
+      <div class="contact-cat reveal">
+        <p class="eyebrow">03</p>
+        <h2>Business Partnerships</h2>
+        <p>Commercial and supplier relationships.</p>
+        <a href="mailto:{{site.email.partnerships}}" data-track="email_click">{{site.email.partnerships}}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid-2 grid-2--wide-left" style="align-items: start">
+    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="company_url" class="form form-card reveal" data-ajax-form
+          data-success-event="contact_form_submit"
+          data-success-title="Thank you for your message."
+          data-success-message="We have received your inquiry and a member of our team will be in touch shortly."
+          data-fallback-email="{{site.email.customerservice}}" novalidate>
+      <input type="hidden" name="form-name" value="contact">
+      {{> attribution}}
+      <p class="hp" aria-hidden="true"><label>Leave empty <input name="company_url" tabindex="-1" autocomplete="off"></label></p>
+      <div class="form-grid">
+        <div class="field">
+          <label for="ct-name">Full name <span class="req" aria-hidden="true">*</span></label>
+          <input id="ct-name" name="full_name" type="text" autocomplete="name" maxlength="120" required>
+        </div>
+        <div class="field">
+          <label for="ct-email">Email address <span class="req" aria-hidden="true">*</span></label>
+          <input id="ct-email" name="email" type="email" autocomplete="email" maxlength="160" required>
+        </div>
+        <div class="field">
+          <label for="ct-phone">Phone number <span class="opt">(optional)</span></label>
+          <input id="ct-phone" name="phone" type="tel" autocomplete="tel" maxlength="40">
+        </div>
+        <div class="field">
+          <label for="ct-country">Country <span class="req" aria-hidden="true">*</span></label>
+          <select id="ct-country" name="country" autocomplete="country-name" required>{{> country-options}}</select>
+        </div>
+        <div class="field field--full">
+          <label for="ct-category">Inquiry category <span class="req" aria-hidden="true">*</span></label>
+          <select id="ct-category" name="inquiry_category" required>
+            <option value="">Select a category</option>
+            <option>Personal shopping</option>
+            <option>Customer support (existing order)</option>
+            <option>Business partnership</option>
+            <option>General inquiry</option>
+          </select>
+        </div>
+        <div class="field field--full">
+          <label for="ct-message">Message <span class="req" aria-hidden="true">*</span></label>
+          <textarea id="ct-message" name="message" rows="6" maxlength="3000" required></textarea>
+        </div>
+      </div>
+      <div class="field field--check">
+        <input id="ct-privacy" name="privacy_acknowledgment" type="checkbox" value="yes" required>
+        <label for="ct-privacy">I have read the <a href="/privacy">Privacy Policy</a> and agree that Etailer Luxury may use these details to respond to my inquiry. <span class="req" aria-hidden="true">*</span></label>
+      </div>
+      <p class="form-note"><span class="req" aria-hidden="true">*</span> Required field</p>
+      <div><button class="btn btn--dark" type="submit">Send Message</button></div>
+      <div class="form__status" role="status" aria-live="polite"></div>
+    </form>
+
+    <aside class="reveal">
+      <p class="eyebrow">Follow Our Finds</p>
+      <h2 class="display-3">Social Channels</h2>
+      <p>Our latest curated finds are shared first on Instagram Stories.</p>
+      <ul class="social-list">
+        <li><a href="{{site.instagram}}" target="_blank" rel="noopener" data-track="instagram_click"><svg class="social-list__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></svg><span>Instagram</span></a></li>
+        {{#if site.whatsapp}}<li><a href="{{site.whatsapp}}" target="_blank" rel="noopener" data-track="whatsapp_click"><svg class="social-list__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.6 20.4l1.25-4.3A8.6 8.6 0 1 1 8.1 19.3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.2 7.9c-.4 0-.8.4-.8 1.1 0 2.9 3.3 6.4 6.6 6.6.7 0 1.2-.5 1.2-.9l.1-.9c0-.2-.1-.3-.3-.4l-1.7-.8c-.2-.1-.4 0-.5.1l-.6.8c-1.1-.5-2-1.4-2.5-2.5l.7-.6c.2-.1.2-.3.1-.5l-.7-1.7c-.1-.2-.3-.3-.5-.3z" fill="currentColor"/></svg><span>WhatsApp Business</span></a></li>{{/if}}
+      </ul>
+      <hr class="rule">
+      <p class="small">Looking for a specific item? Our <a href="/request-sourcing">sourcing request form</a> captures everything we need to find it for you.</p>
+    </aside>
+  </div>
+</section>

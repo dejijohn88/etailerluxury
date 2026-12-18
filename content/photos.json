@@ -1,0 +1,139 @@
+{
+  "_note": "Site photography. Each key is used in pages as {{photo:key}}. Files live in assets/img/photos/<file>-<width>.webp. All stock images are free under the Unsplash License or the Pexels License (commercial use allowed, attribution not required but credited here). Replace with owned photography over time.",
+  "photos": {
+    "shopping-friends": {
+      "file": "shopping-friends",
+      "widths": [
+        800,
+        1200
+      ],
+      "ratio": [
+        1,
+        1
+      ],
+      "alt": "Two friends smiling as they look inside their shopping bags together",
+      "sizes": "(min-width: 900px) 45vw, 100vw",
+      "credit": "Vitaly Gariev",
+      "source": "https://unsplash.com/photos/NGvxl1Y48rQ"
+    },
+    "personal-shopping": {
+      "file": "personal-shopping-sourcing",
+      "widths": [
+        800,
+        1200
+      ],
+      "ratio": [
+        3,
+        4
+      ],
+      "alt": "A personal shopper, seen from behind, selecting leather goods from a boutique shelf",
+      "sizes": "(min-width: 1080px) 25vw, (min-width: 640px) 50vw, 100vw",
+      "credit": "cottonbro studio (Pexels)",
+      "source": "https://www.pexels.com/photo/a-woman-looking-leather-wallets-6649427/"
+    },
+    "handbag": {
+      "file": "handbag",
+      "widths": [
+        800,
+        1200
+      ],
+      "ratio": [
+        8,
+        5
+      ],
+      "alt": "Grey leather handbag with gold buckles",
+      "sizes": "(min-width: 1080px) 25vw, (min-width: 640px) 50vw, 100vw",
+      "credit": "mostafa mahmoudi",
+      "source": "https://unsplash.com/photos/J4DnKxz_3sA"
+    },
+    "heel": {
+      "file": "heel",
+      "widths": [
+        800,
+        1200
+      ],
+      "ratio": [
+        2,
+        3
+      ],
+      "alt": "Nude pointed-toe stiletto on a dark wooden surface",
+      "sizes": "(min-width: 1080px) 25vw, (min-width: 640px) 50vw, 100vw",
+      "credit": "Jonathan Borba",
+      "source": "https://unsplash.com/photos/BI9NjChWn6s"
+    },
+    "gift-box": {
+      "file": "gift-box",
+      "widths": [
+        800,
+        1200
+      ],
+      "ratio": [
+        3,
+        4
+      ],
+      "alt": "Striped gift box tied with a burgundy satin ribbon",
+      "sizes": "(min-width: 1080px) 25vw, (min-width: 640px) 50vw, 100vw",
+      "credit": "Annie Spratt",
+      "source": "https://unsplash.com/photos/rR59irzeUl0"
+    },
+    "department-store": {
+      "file": "department-store",
+      "widths": [
+        800,
+        1400
+      ],
+      "ratio": [
+        4,
+        3
+      ],
+      "alt": "Ornate glass dome above a grand department store interior",
+      "sizes": "(min-width: 900px) 50vw, 100vw",
+      "credit": "Johann Ströhfeldt",
+      "source": "https://unsplash.com/photos/nCnfUTfxlWA"
+    },
+    "about-story": {
+      "file": "story-white-bag",
+      "widths": [
+        800,
+        1200
+      ],
+      "ratio": [
+        800,
+        1004
+      ],
+      "alt": "Hands lifting white tissue paper from a white Etailer Luxury shopping bag",
+      "sizes": "(min-width: 900px) 50vw, 100vw",
+      "credit": "Aninge Fetzer (bag recoloured, Etailer Luxury logo added)",
+      "source": "https://unsplash.com/photos/SdzYWE7_ujo"
+    },
+    "paris-building": {
+      "file": "paris-building",
+      "widths": [
+        800,
+        1200
+      ],
+      "ratio": [
+        800,
+        1283
+      ],
+      "alt": "Classic Parisian building with wrought-iron balconies",
+      "sizes": "(min-width: 900px) 45vw, 100vw",
+      "credit": "Louis Paulin",
+      "source": "https://unsplash.com/photos/L03My8WJcN0"
+    },
+    "founder": {
+      "file": "founder-kessiena",
+      "widths": [
+        738
+      ],
+      "ratio": [
+        1,
+        1
+      ],
+      "alt": "Portrait of Kessiena, founder of Etailer Luxury",
+      "sizes": "(min-width: 900px) 40vw, 100vw",
+      "credit": "Etailer Luxury (owned)",
+      "source": "Supplied by Etailer Luxury"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_note": "Global site settings. Edit these values and redeploy. Items marked CONFIRM must be verified by Etailer Luxury before launch.",
+  "name": "Etailer Luxury",
+  "tagline": "Luxury Without Borders.",
+  "domain": "https://etailerluxury.com",
+  "email": {
+    "customerservice": "customerservice@etailerluxury.com",
+    "concierge": "concierge@etailerluxury.com",
+    "partnerships": "partnerships@etailerluxury.com",
+    "privacy": "customerservice@etailerluxury.com"
+  },
+  "instagram": "https://www.instagram.com/shopetailerluxury/",
+  "whatsapp": "https://wa.me/14692264603",
+  "whatsapp_message": "",
+  "_whatsapp_message_note": "Optional pre-filled text for the WhatsApp buttons. Leave empty to open a blank chat.",
+  "_whatsapp_note": "Leave empty to hide. Use the wa.me format, e.g. https://wa.me/2348000000000",
+  "ga4_id": "",
+  "_ga4_note": "GA4 Measurement ID (G-XXXXXXX). Analytics only loads after a visitor accepts analytics cookies.",
+  "founded_years": "six",
+  "policies_effective_date": "December 2026"
+}

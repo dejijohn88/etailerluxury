@@ -1,0 +1,166 @@
+<!--meta {"title": "Partnerships | Connecting Luxury With New Markets | Etailer Luxury", "description": "Partner with Etailer Luxury to reach established luxury consumers across Nigeria, the US, the UK, Canada and the African diaspora through demand-driven, customer-funded procurement.", "path": "/partnerships", "nav": "partnerships"} -->
+
+<section class="page-hero page-hero--dark">
+  <div class="container">
+    <p class="eyebrow">Partnerships</p>
+    <h1 class="display-1">Connecting Luxury With <em>New Markets.</em></h1>
+    <p class="lead">Etailer Luxury seeks to build meaningful commercial relationships with international luxury retailers, connecting exceptional products with customers across global markets.</p>
+    <div class="btn-row"><a class="btn btn--light" href="#partnership-inquiry" data-track="partnership_cta_click">Explore a Partnership</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid-2 grid-2--wide-left">
+    <div class="reveal">
+      <p class="eyebrow">About Our Commercial Model</p>
+      <h2 class="display-2">Demand-Driven. <em>Customer-Funded.</em></h2>
+      <hr class="rule">
+      <p class="lead">Etailer Luxury operates a customer-funded, on-demand procurement model, combining personalized luxury sourcing, direct customer engagement and international fulfillment.</p>
+      <p>With six years of operating experience, we offer prospective retail partners an additional route to reach established luxury consumers across Nigeria, the United States, the United Kingdom and Canada.</p>
+    </div>
+    <div class="media media--portrait reveal">
+      {{photo:paris-building}}
+    </div>
+  </div>
+</section>
+
+<section class="section section--white">
+  <div class="container grid-2">
+    <div class="reveal">
+      <p class="eyebrow">Why Partner With Us</p>
+      <h2 class="display-2">Why Partner With <em>Etailer Luxury?</em></h2>
+    </div>
+    <ul class="check-list reveal">
+      <li>Established international customer relationships</li>
+      <li>Access to Nigerian luxury consumers and the international African diaspora</li>
+      <li>Demand-driven purchasing</li>
+      <li>Customer-funded procurement</li>
+      <li>Curated product promotion</li>
+      <li>Direct customer engagement</li>
+      <li>International fulfillment experience</li>
+      <li>Potential for recurring purchasing activity</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section--dark">
+  <div class="container grid-2">
+    <div class="reveal">
+      <p class="eyebrow">Partnership Opportunities</p>
+      <h2 class="display-3">We Are Interested in Exploring</h2>
+      <ul class="check-list">
+        <li>B2B commercial purchasing accounts</li>
+        <li>Preferential trade pricing</li>
+        <li>Private sale access</li>
+        <li>Flexible order arrangements</li>
+        <li>Product catalogue access</li>
+        <li>Curated promotional collaborations</li>
+        <li>International fulfillment partnerships</li>
+        <li>Long-term commercial relationships</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <p class="eyebrow">Who We Want to Work With</p>
+      <h2 class="display-3">Our Ideal Partners</h2>
+      <ul class="check-list">
+        <li>Luxury fashion retailers</li>
+        <li>Multi-brand boutiques</li>
+        <li>Authorized luxury distributors</li>
+        <li>International department stores</li>
+        <li>Luxury e-commerce platforms</li>
+        <li>Logistics and fulfillment providers</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="partnership-inquiry">
+  <div class="container container--mid">
+    <div class="reveal" style="margin-bottom: 3rem">
+      <p class="eyebrow">Partnership Inquiry</p>
+      <h2 class="display-2">Start the <em>Conversation.</em></h2>
+      <p class="lead">Tell us about your business and the partnership you have in mind. Our partnerships team will review your inquiry and be in touch.</p>
+    </div>
+
+    <form name="partnership" method="POST" data-netlify="true" netlify-honeypot="company_url" class="form form-card" data-ajax-form
+          data-start-event="partnership_form_start" data-success-event="partnership_form_submit"
+          data-success-title="Thank you for connecting with Etailer Luxury."
+          data-success-message="We have received your inquiry. Our team will review your information and contact you regarding the next steps."
+          data-fallback-email="{{site.email.partnerships}}" novalidate>
+      <input type="hidden" name="form-name" value="partnership">
+      <input type="hidden" name="inquiry_type" value="Commercial partnership inquiry">
+      {{> attribution}}
+      <p class="hp" aria-hidden="true"><label>Leave empty <input name="company_url" tabindex="-1" autocomplete="off"></label></p>
+
+      <div class="form-grid">
+        <div class="field">
+          <label for="pt-company">Company name <span class="req" aria-hidden="true">*</span></label>
+          <input id="pt-company" name="company_name" type="text" autocomplete="organization" maxlength="160" required>
+        </div>
+        <div class="field">
+          <label for="pt-name">Contact person's full name <span class="req" aria-hidden="true">*</span></label>
+          <input id="pt-name" name="full_name" type="text" autocomplete="name" maxlength="120" required>
+        </div>
+        <div class="field">
+          <label for="pt-title">Job title <span class="req" aria-hidden="true">*</span></label>
+          <input id="pt-title" name="job_title" type="text" autocomplete="organization-title" maxlength="120" required>
+        </div>
+        <div class="field">
+          <label for="pt-email">Business email <span class="req" aria-hidden="true">*</span></label>
+          <input id="pt-email" name="email" type="email" autocomplete="email" maxlength="160" required>
+        </div>
+        <div class="field">
+          <label for="pt-phone">Phone number <span class="opt">(optional)</span></label>
+          <input id="pt-phone" name="phone" type="tel" autocomplete="tel" maxlength="40">
+        </div>
+        <div class="field">
+          <label for="pt-website">Company website <span class="opt">(optional)</span></label>
+          <input id="pt-website" name="website" type="url" autocomplete="url" placeholder="https://" maxlength="300">
+        </div>
+        <div class="field">
+          <label for="pt-country">Country <span class="req" aria-hidden="true">*</span></label>
+          <select id="pt-country" name="country" autocomplete="country-name" required>{{> country-options}}</select>
+        </div>
+        <div class="field">
+          <label for="pt-type">Business type <span class="req" aria-hidden="true">*</span></label>
+          <select id="pt-type" name="business_type" required>
+            <option value="">Select business type</option>
+            <option>Luxury fashion retailer</option>
+            <option>Multi-brand boutique</option>
+            <option>Authorized luxury distributor</option>
+            <option>Department store</option>
+            <option>Luxury e-commerce platform</option>
+            <option>Logistics / fulfillment provider</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field field--full">
+          <label for="pt-interest">Partnership interest <span class="req" aria-hidden="true">*</span></label>
+          <select id="pt-interest" name="partnership_interest" required>
+            <option value="">Select an area of interest</option>
+            <option>B2B commercial purchasing account</option>
+            <option>Preferential trade pricing</option>
+            <option>Private sale access</option>
+            <option>Product catalogue access</option>
+            <option>Curated promotional collaboration</option>
+            <option>International fulfillment partnership</option>
+            <option>Long-term commercial relationship</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field field--full">
+          <label for="pt-info">Additional information <span class="opt">(optional)</span></label>
+          <textarea id="pt-info" name="message" maxlength="3000" rows="5"></textarea>
+        </div>
+      </div>
+
+      <div class="field field--check">
+        <input id="pt-privacy" name="privacy_acknowledgment" type="checkbox" value="yes" required>
+        <label for="pt-privacy">I have read the <a href="/privacy">Privacy Policy</a> and agree that Etailer Luxury may use these details to respond to my inquiry. <span class="req" aria-hidden="true">*</span></label>
+      </div>
+      <p class="form-note"><span class="req" aria-hidden="true">*</span> Required field</p>
+      <div><button class="btn btn--dark" type="submit">Submit Partnership Inquiry</button></div>
+      <div class="form__status" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
