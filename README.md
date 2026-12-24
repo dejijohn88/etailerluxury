@@ -10,7 +10,7 @@ A static, responsive, SEO-ready site built from the PRD. It runs on Netlify, use
 site/
 ├── build.js              Builds src/ + content/ into dist/ (Netlify runs this on deploy)
 ├── netlify.toml          Build settings, redirects, security headers
-├── static/               Copied into dist/ as is. static/deals is the deal-story maker (unlisted, noindex)
+├── static/               Copied into dist/ as is. static/deals makes deal stories, static/post makes feed carousels (unlisted, noindex)
 ├── content/              ← Edit these files to change site content without touching code
 │   ├── site.json         Domain, emails, Instagram, WhatsApp, GA4 ID, policy date
 │   ├── brands.json       Brand directory and product categories (set active:false to hide one)
