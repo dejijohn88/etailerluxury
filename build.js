@@ -178,6 +178,8 @@ function copyDir(from, to) {
 fs.mkdirSync(OUT, { recursive: true });
 for (const entry of fs.readdirSync(OUT)) fs.rmSync(path.join(OUT, entry), { recursive: true, force: true });
 copyDir(path.join(ROOT, 'assets'), path.join(OUT, 'assets'));
+// Standalone pages (no site header or footer), copied as they are: static/deals -> /deals
+copyDir(path.join(ROOT, 'static'), OUT);
 
 // Cache-busting: append a short content hash to the CSS/JS links, so every
 // browser fetches the new file as soon as it changes (no stale styles after an update).
