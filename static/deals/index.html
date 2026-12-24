@@ -16,14 +16,15 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#111;color:#FAF8F3;font:400 16px/1.4 IN,-apple-system,sans-serif;padding:16px 16px 40px}
 main{max-width:420px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
-canvas{width:100%;height:auto;display:block;border:1px solid #333;touch-action:none;cursor:grab}
+canvas{display:block;align-self:center;height:46vh;width:auto;max-width:100%;border:1px solid #333;touch-action:pan-y;cursor:grab}
 label{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#C5A572;margin-bottom:5px}
 input,select{width:100%;font:inherit;font-size:17px;color:#111;background:#FAF8F3;border:0;border-radius:0;padding:12px;height:48px}
 input[type=range]{background:transparent;padding:0;height:32px;accent-color:#C5A572}
 .row{display:flex;gap:10px}.row>div{flex:1;min-width:0}.row>div.cur{flex:0 0 88px}
 button,.pick{display:block;width:100%;height:52px;border:1px solid #C5A572;background:transparent;color:#FAF8F3;font:700 14px/50px IN,sans-serif;letter-spacing:.18em;text-transform:uppercase;text-align:center;cursor:pointer}
 button.main{background:#C5A572;color:#111}
-button:disabled{opacity:.4}
+#save{position:sticky;bottom:12px;z-index:2;box-shadow:0 0 0 12px #111}
+#save.wait{background:#111;color:#C5A572}
 #file{position:absolute;width:1px;height:1px;opacity:0}
 .hint{font-size:13px;color:#B9B2A6;text-align:center}
 </style>
@@ -33,7 +34,7 @@ button:disabled{opacity:.4}
   <label class="pick" for="file">1. Choose screenshot</label>
   <input id="file" type="file" accept="image/*">
   <canvas id="c" width="1080" height="1920"></canvas>
-  <p class="hint">Drag the picture to move it. Use the slider to zoom past the shop's buttons and name.</p>
+  <p class="hint">Zoom with the slider to cut out the shop's buttons, then drag to centre. Fill in the boxes below.</p>
   <input id="zoom" type="range" min="1" max="4" step="0.01" value="1" aria-label="Zoom">
   <div><label for="item">2. Item</label><input id="item" placeholder="Brand and style" autocomplete="off"></div>
   <div class="row">
@@ -42,7 +43,7 @@ button:disabled{opacity:.4}
     <div><label for="now">Deal</label><input id="now" inputmode="decimal" placeholder="540" autocomplete="off"></div>
   </div>
   <div><label for="sizes">Sizes (shoes; leave empty otherwise)</label><input id="sizes" placeholder="EU 37, 38, 39" autocomplete="off"></div>
-  <button class="main" id="save" disabled>3. Save story</button>
+  <button class="main wait" id="save">Choose a screenshot</button>
   <button id="next">Next deal</button>
 </main>
 <script>
@@ -121,7 +122,10 @@ function draw() {
   g.fillText('Limited time. Your quote confirms the final total, incl. service and delivery.', 540, 1670);
   g.fillText('Independent personal shopper. Not affiliated with the brands shown.', 540, 1700);
   if (logo.complete && logo.width) { const w = 210; g.drawImage(logo, 540 - w / 2, 1724, w, w * logo.height / logo.width); }
-  $('save').disabled = !(photo && now);
+  const ready = !!(photo && now);
+  $('save').classList.toggle('wait', !ready);
+  $('save').textContent = ready ? '3. Save story' : photo ? 'Type the deal price' : 'Choose a screenshot';
+  canvas.style.touchAction = zoom > 1.01 ? 'none' : 'pan-y';   // not zoomed: a swipe scrolls the page
 }
 
 $('file').addEventListener('change', e => {
@@ -146,6 +150,8 @@ canvas.addEventListener('pointermove', e => {
 for (const t of ['pointerup', 'pointercancel']) canvas.addEventListener(t, () => drag = null);
 
 $('save').addEventListener('click', async () => {
+  if (!photo) return $('file').click();
+  if (!number($('now').value)) return $('now').focus();
   const name = 'etailer-deal-' + Date.now() + '.jpg';
   // built without waiting, so phones still treat the share sheet as a response to the tap
   const data = atob(canvas.toDataURL('image/jpeg', 0.95).split(',')[1]);
